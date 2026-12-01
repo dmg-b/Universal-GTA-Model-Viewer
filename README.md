@@ -10,7 +10,7 @@ Universal GTA Model Viewer (UGMV) — лучшая и самая удобная 
 
 <img width="210" height="280" alt="player_1796131591" src="https://github.com/user-attachments/assets/8b57656a-281d-43db-8fe9-03d3ef47a741" />
 <img width="280" height="280" alt="UGMV LOGO_1796131724" src="https://github.com/user-attachments/assets/cc21c74b-9c4d-4471-b014-07dee6c7d921" /> <img width="210" height="280" alt="cj_1796132649" src="https://github.com/user-attachments/assets/faea249f-49d3-44a4-ac8c-6ab2cdd88d0e" /><br>
-<img width="280" height="280" alt="stallion_1796132277" src="https://github.com/user-attachments/assets/48c9e847-cc16-49ed-9fd1-fad30f8c9e8e" />
+<img width="710" height="280" alt="stallion_1796133059" src="https://github.com/user-attachments/assets/44e8e726-28ef-4ad1-a467-6ec4e2254eac" />
 
 ---
 
