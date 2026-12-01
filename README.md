@@ -9,7 +9,8 @@
 Universal GTA Model Viewer (UGMV) — лучшая и самая удобная программа для просмотра моделей из GTA III, GTA Vice City и GTA San Andreas, а также пользовательских моделей в формате DFF + TXD.
 
 <img width="210" height="280" alt="player_1796131591" src="https://github.com/user-attachments/assets/8b57656a-281d-43db-8fe9-03d3ef47a741" />
-<img width="280" height="280" alt="UGMV LOGO_1796131724" src="https://github.com/user-attachments/assets/cc21c74b-9c4d-4471-b014-07dee6c7d921" /><img width="210" height="280" alt="player_1796131591" src="https://github.com/user-attachments/assets/8b57656a-281d-43db-8fe9-03d3ef47a741" /><img width="280" height="280" alt="stallion_1796132277" src="https://github.com/user-attachments/assets/48c9e847-cc16-49ed-9fd1-fad30f8c9e8e" />
+<img width="280" height="280" alt="UGMV LOGO_1796131724" src="https://github.com/user-attachments/assets/cc21c74b-9c4d-4471-b014-07dee6c7d921" /><img width="210" height="280" alt="cj_1796132556" src="https://github.com/user-attachments/assets/e7a8fb1c-749a-4741-8fad-00da73e16610" /><br>
+<img width="280" height="280" alt="stallion_1796132277" src="https://github.com/user-attachments/assets/48c9e847-cc16-49ed-9fd1-fad30f8c9e8e" />
 
 ---
 
