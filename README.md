@@ -213,6 +213,6 @@ custom\
 <img width="1920" height="1064" alt="11" src="https://github.com/user-attachments/assets/042ea8e9-0a3d-48d7-bd55-692ada7743d5" />
 <img width="1920" height="1064" alt="13" src="https://github.com/user-attachments/assets/4da35844-5024-4872-b163-6c7f8f59ed8f" />
 <img width="1920" height="1064" alt="14" src="https://github.com/user-attachments/assets/9bb6acb4-a5cb-41e0-8ccc-640a504e3d0b" />
-<img width="1920" height="1064" alt="15 (1)" src="https://github.com/user-attachments/assets/1420edb9-4c5a-4924-b521-1deb786dcc1f" />
+
 <img width="1920" height="1064" alt="16" src="https://github.com/user-attachments/assets/59408a7c-9b8a-46b5-9299-161a4cb47f0b" />
 </div>
